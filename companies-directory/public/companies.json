@@ -1,0 +1,67 @@
+[
+  {
+    "id": 1,
+    "name": "TechNova Solutions",
+    "industry": "Software",
+    "location": "San Francisco, USA",
+    "employees": 120,
+    "website": "https://technova.com"
+  },
+  {
+    "id": 2,
+    "name": "GreenLeaf Corp",
+    "industry": "Renewable Energy",
+    "location": "Berlin, Germany",
+    "employees": 85,
+    "website": "https://greenleaf.de"
+  },
+  {
+    "id": 3,
+    "name": "FinEdge Analytics",
+    "industry": "Finance",
+    "location": "London, UK",
+    "employees": 200,
+    "website": "https://finedge.co.uk"
+  },
+  {
+  "id": 4,
+  "name": "SolarWave Technologies",
+  "industry": "Clean Energy",
+  "location": "Austin, USA",
+  "employees": 150,
+  "website": "https://solarwave-tech.com"
+},
+{
+  "id": 5,
+  "name": "MediCore Systems",
+  "industry": "Healthcare",
+  "location": "Toronto, Canada",
+  "employees": 95,
+  "website": "https://medicoresys.ca"
+},
+{
+  "id": 6,
+  "name": "EduNext Platforms",
+  "industry": "EdTech",
+  "location": "Bangalore, India",
+  "employees": 60,
+  "website": "https://edunext.in"
+},
+{
+  "id": 7,
+  "name": "ByteCraft Innovations",
+  "industry": "Artificial Intelligence",
+  "location": "Tokyo, Japan",
+  "employees": 140,
+  "website": "https://bytecraft.ai"
+},
+{
+  "id": 8,
+  "name": "AquaPure Systems",
+  "industry": "Water Treatment",
+  "location": "Melbourne, Australia",
+  "employees": 75,
+  "website": "https://aquapuresys.au"
+}
+
+]
